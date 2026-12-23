@@ -28,6 +28,7 @@ jobs:
   build:
 
     runs-on: ubuntu-latest
+    environment: manual-approval
 
     steps:
     - uses: actions/checkout@v4
